@@ -3,25 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Google Search Console ownership proof (the second method, beside
-     googlee394e37a190d4bae.html). Never remove it. -->
-<meta name="google-site-verification" content="P5srpzbxaLQCIANpLNZNe4uz-L7d1lT3Y6nk0p63hQY" />
+<meta name="google-site-verification" content="P5srpzbxaLQCIANpLNZNe4uz-L7d1lT3Y6nk0p63hQY">
 <title>KindPulse</title>
-<style>
-  :root { color-scheme: light dark; --bg: #ffffff; --text: #1a1a1a; --soft: #5f6368; --accent: #0b8fc0; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #121212; --text: #ffffff; --soft: #a0a0a0; --accent: #26b3e7; } }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, sans-serif; }
-  main { max-width: 560px; margin: 0 auto; padding: 56px 16px; }
-  h1 { font-size: 28px; margin: 0 0 8px; }
-  p { color: var(--soft); }
-  a { color: var(--accent); }
-</style>
+<meta name="description" content="A calendar and to-do app that helps you stay close to the people who matter.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="/static/favicon.png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/site.css">
 </head>
 <body>
-<main>
-  <h1>KindPulse Calendar</h1>
-  <p>A local-first calendar and to-do app for Android that helps you stay in touch with the people who matter.</p>
-  <p><a href="https://kind-pulse.github.io/privacy-policy/kind-pulse/">Privacy policy</a> &middot; <a href="https://kind-pulse.github.io/privacy-policy/kind-pulse/terms/">Terms of service</a></p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/static/logo-64.png" alt="" width="30" height="30">KindPulse</a>
+    <nav><a href="/help/">Help</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <img class="hero-logo" src="/static/logo.png" alt="KindPulse" width="150" height="150">
+  <h1>Stay close to the people who matter.</h1>
+  <p class="lede">KindPulse is a calendar and to-do app with a heart. It keeps your plans in order and reminds you to be kind to the people in your life.</p>
+  <span class="cta" aria-disabled="true">Coming soon to Google Play</span>
+  <p class="note">Free · No account · No ads</p>
+</section>
+
+<section class="shots" aria-label="Screenshots">
+  <figure><img src="/static/shots/month.webp" alt="The month view" width="440" height="978" loading="lazy"><figcaption>Your month at a glance</figcaption></figure>
+  <figure><img src="/static/shots/people.webp" alt="The Relationships page" width="440" height="978" loading="lazy"><figcaption>Who could use some attention</figcaption></figure>
+  <figure><img src="/static/shots/plan.webp" alt="Planning something kind" width="440" height="978" loading="lazy"><figcaption>Ideas for something kind</figcaption></figure>
+  <figure><img src="/static/shots/achievements.webp" alt="The Achievements page" width="440" height="978" loading="lazy"><figcaption>Kindness that adds up</figcaption></figure>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+    <h2>Calendar and tasks</h2>
+    <p>Month, week and day views, repeats, checklists, priorities and tags.</p>
+  </div>
+  <div class="feature">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+    <h2>Your people</h2>
+    <p>Hearts show who could use some attention, and fill up again when you spend time together.</p>
+  </div>
+  <div class="feature">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+    <h2>Kindness ideas</h2>
+    <p>Ideas that fit each person, saved as a task when you pick one.</p>
+  </div>
+  <div class="feature">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M5 21v-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7M5 16c2.3 1.3 4.7 1.3 7 0s4.7-1.3 7 0M12 12V8M12 5.5v-.5"/></svg>
+    <h2>Birthdays included</h2>
+    <p>Birthdays and anniversaries from your contacts show up on their own.</p>
+  </div>
+  <div class="feature">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+    <h2>Bring your calendar</h2>
+    <p>Import from Google, Microsoft, Todoist and other apps.</p>
+  </div>
+  <div class="feature">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+    <h2>Private</h2>
+    <p>Nothing is sent to us. Your calendar is saved on your phone, behind an optional app lock.</p>
+  </div>
+</section>
+
 </main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 KindPulse</span>
+    <nav><a href="/privacy-policy/kind-pulse/">Privacy</a><a href="/privacy-policy/kind-pulse/terms/">Terms</a><a href="/help/">Help</a></nav>
+  </div>
+</footer>
 </body>
 </html>
